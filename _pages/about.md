@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I’m Samuel, an applied mathematician who enhances the security of Google’s AI systems as part of its ML Red Team.
+Hi! I’m Samuel, an applied mathematician working on the security of AI agents as part of the Agent Security Team at Google DeepMind in Zurich.
 
 ## Curriculum Vitae
 
@@ -21,7 +21,11 @@ Hi! I’m Samuel, an applied mathematician who enhances the security of Google�
 * B.Sc. in Mathematics, University of Freiburg, 2016
 
 ### Experience
-* Jan 2025–Present: **Software Engineer**
+* Apr 2026–Present: **Software Engineer**
+  * Google DeepMind, Zurich
+  * Agent Security Team
+
+* Jan 2025–Mar 2026: **Software Engineer**
   * Google
   * ML Red Team
 
