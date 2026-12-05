@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I’m Samuel, an applied mathematician working on the security of AI agents as part of the Agent Security Team at Google DeepMind in Zurich.
+Hi! I’m Samuel, and I work on the security of AI agents as part of the Agent Security Team at Google DeepMind in Zurich.
 
 ## Curriculum Vitae
 
